@@ -1,0 +1,11 @@
+[project]
+name = "donation"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.blood-donation]
+path = "contracts/blood-donation.clar"
+depends_on = []
